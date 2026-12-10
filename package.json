@@ -1,0 +1,30 @@
+{
+  "name": "b2b-lead-mx-enricher-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server & CLI for B2B website contact extraction, DNS/MX email verification, ad-pixel detection, and Google Maps -> n8n lead enrichment powered by Apify.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "b2b-lead-mx-enricher-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --check index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "b2b-leads",
+    "email-scraper",
+    "mx-verifier",
+    "ad-pixels",
+    "apify",
+    "n8n",
+    "lead-enrichment",
+    "google-maps"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

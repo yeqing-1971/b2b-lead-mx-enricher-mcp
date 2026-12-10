@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apifyToken:
+        type: string
+        description: Optional Apify API token for full multi-page B2B website enrichment (leave blank to use free local DNS/MX verification only).
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['index.js'],
+      env: config.apifyToken ? { APIFY_TOKEN: config.apifyToken } : {}
+    })
